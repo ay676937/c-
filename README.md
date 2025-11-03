@@ -1,5 +1,5 @@
-# c++
-Mini Calculator using c++
+# c++ projects and codes
+1.Mini Calculator using c++
 
 
 #include <iostream>
